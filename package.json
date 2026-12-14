@@ -39,31 +39,30 @@
     "release": "standard-version --prerelease alpha && git push --follow-tags && pnpm publish --tag next"
   },
   "dependencies": {
-    "@apollo/client": "^4.0.0",
-    "@nuxt/kit": "^4.2.2",
-    "@rollup/plugin-graphql": "^2.0.5",
-    "@vue/apollo-composable": "^4.2.2",
-    "@vue/apollo-option": "^4.2.2",
-    "cookie-es": "^2.0.0",
-    "defu": "^6.1.4",
+    "@apollo/client": "^4.3.11",
+    "@nuxt/kit": "^4.7.1",
+    "@rollup/plugin-graphql": "^3.1.0",
+    "@vue/apollo-composable": "^5.0.0-beta.1",
+    "cookie-es": "^3.1.1",
+    "defu": "^6.1.7",
     "destr": "^2.0.5",
-    "graphql": "^16.12.0",
-    "graphql-tag": "^2.12.6",
-    "graphql-ws": "^6.0.6",
-    "jiti": "^2.6.1",
-    "ohash": "^2.0.11",
+    "graphql": "^17.1.0",
+    "graphql-tag": "^2.13.0",
+    "graphql-ws": "^6.5.0",
+    "jiti": "^2.7.0",
+    "ohash": "^2.0.12",
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
-    "@eslint/compat": "^2.0.0",
-    "@nuxt/eslint-config": "^1.12.1",
-    "@nuxt/module-builder": "^1.0.2",
-    "@nuxt/schema": "^4.2.2",
-    "@nuxt/ui": "^4.0.0",
-    "@types/node": "^24.10.4",
-    "eslint": "^9.39.2",
-    "nuxt": "^4.2.2",
-    "semantic-release": "^25.0.2"
+    "@eslint/compat": "^2.1.1",
+    "@nuxt/eslint-config": "^1.17.0",
+    "@nuxt/module-builder": "^1.0.4",
+    "@nuxt/schema": "^4.7.1",
+    "@nuxt/ui": "^4.13.2",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "nuxt": "^4.7.1",
+    "semantic-release": "^26.0.2"
   },
   "publishConfig": {
     "access": "public"
@@ -71,5 +70,5 @@
   "resolutions": {
     "@nirvati/nuxt-apollo": "link:."
   },
-  "packageManager": "pnpm@10.13.1"
+  "packageManager": "pnpm@12.29.0"
 }

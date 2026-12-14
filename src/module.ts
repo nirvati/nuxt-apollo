@@ -3,12 +3,11 @@ import { createJiti } from 'jiti'
 import { defu } from 'defu'
 import { useLogger, addPlugin, addImports, addTemplate, createResolver, defineNuxtModule, addVitePlugin } from '@nuxt/kit'
 import GraphQLPlugin from '@rollup/plugin-graphql'
-import type { PluginOption } from 'vite'
 import { name, version } from '../package.json'
 import type { ClientConfig, NuxtApolloConfig, ErrorResponse } from './types'
 import { serializeConfig } from './serialize'
 
-export type { ClientConfig, ErrorResponse }
+export type { ClientConfig, ErrorResponse, NuxtApolloConfig }
 
 const logger = useLogger(name)
 
@@ -159,7 +158,8 @@ export default defineNuxtModule<ModuleOptions>({
           ].map(n => ({ name: n, from: '@vue/apollo-composable' })))
     ])
 
-    addVitePlugin(GraphQLPlugin())
+    // @rollup/plugin-graphql is typed as a Rollup plugin, which is runtime-compatible with Vite but no longer structurally assignable to Vite 8's plugin type
+    addVitePlugin(GraphQLPlugin() as unknown as Parameters<typeof addVitePlugin>[0])
 
     addVitePlugin(() => ({
       name: 'apollo-composable-optimize-deps',
